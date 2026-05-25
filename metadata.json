@@ -1,0 +1,6 @@
+{
+  "name": "Intone",
+  "description": "A workspace with a folder called intone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
